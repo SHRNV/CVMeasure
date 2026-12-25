@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.so
+
+# Среда
+.env
+.secrets/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Веса моделей (большие, скачиваются через scripts/download_models.py)
+models/
+
+# Логи прогонов; eval_report*.json коммитятся как валидные артефакты
+results/*.log
+results/*.tmp
+
+# Системное
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+*.bak

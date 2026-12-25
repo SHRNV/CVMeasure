@@ -1,0 +1,44 @@
+[
+  {
+    "image": "box1_v1.heic",
+    "object_id": "box1_logitech_c270",
+    "length_cm": 13,
+    "width_cm": 13,
+    "height_cm": 8,
+    "distance_m": 0.27,
+    "_comment": "коробка от Logitech C270 webcam, ракурс 30° 3/4 справа, карта рядом"
+  },
+  {
+    "image": "box1_v2.heic",
+    "object_id": "box1_logitech_c270",
+    "length_cm": 13,
+    "width_cm": 13,
+    "height_cm": 8,
+    "distance_m": 0.30,
+    "_comment": "та же коробка, ракурс 45° слева"
+  },
+  {
+    "image": "box1_v3.heic",
+    "object_id": "box1_logitech_c270",
+    "length_cm": 13,
+    "width_cm": 13,
+    "height_cm": 8,
+    "distance_m": 0.35,
+    "_comment": "та же коробка, фронтальный 20° сверху"
+  },
+  {
+    "image": "box2_v1.heic",
+    "object_id": "box2_shoebox",
+    "length_cm": 33,
+    "width_cm": 22,
+    "height_cm": 12,
+    "_comment": "коробка от обуви, дистанция автоматически по карте в кадре"
+  },
+  {
+    "image": "box2_v2.heic",
+    "object_id": "box2_shoebox",
+    "length_cm": 33,
+    "width_cm": 22,
+    "height_cm": 12
+  }
+]

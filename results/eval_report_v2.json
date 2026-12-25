@@ -1,0 +1,2923 @@
+{
+  "n_total": 91,
+  "n_completed": 91,
+  "n_failed": 0,
+  "success_rate": 1.0,
+  "mae_cm": {
+    "L": 17.406593406593405,
+    "W": 12.241758241758241,
+    "H": 4.934065934065934,
+    "overall": 11.527472527472527
+  },
+  "median_err_cm": {
+    "L": 6.0,
+    "W": 4.0,
+    "H": 2.0,
+    "overall": 3.0
+  },
+  "p95_err_cm": {
+    "L": 103.5,
+    "W": 72.0,
+    "H": 28.0,
+    "overall": 51.0
+  },
+  "mean_time_ms": 12598.362637362638,
+  "p95_time_ms": 14049.5,
+  "variance_by_object": {
+    "Box": {
+      "n_views": 4,
+      "std_L_cm": 44.57,
+      "std_W_cm": 26.29,
+      "std_H_cm": 13.08,
+      "max_L_cm": 108,
+      "min_L_cm": 16,
+      "max_W_cm": 65,
+      "min_W_cm": 10,
+      "max_H_cm": 33,
+      "min_H_cm": 6
+    },
+    "Camera": {
+      "n_views": 7,
+      "std_L_cm": 62.05,
+      "std_W_cm": 39.58,
+      "std_H_cm": 19.89,
+      "max_L_cm": 179,
+      "min_L_cm": 16,
+      "max_W_cm": 114,
+      "min_W_cm": 13,
+      "max_H_cm": 58,
+      "min_H_cm": 10
+    },
+    "Cards": {
+      "n_views": 7,
+      "std_L_cm": 3.27,
+      "std_W_cm": 2.61,
+      "std_H_cm": 2.76,
+      "max_L_cm": 23,
+      "min_L_cm": 13,
+      "max_W_cm": 16,
+      "min_W_cm": 9,
+      "max_H_cm": 12,
+      "min_H_cm": 5
+    },
+    "Detail": {
+      "n_views": 6,
+      "std_L_cm": 5.54,
+      "std_W_cm": 4.13,
+      "std_H_cm": 1.21,
+      "max_L_cm": 34,
+      "min_L_cm": 20,
+      "max_W_cm": 25,
+      "min_W_cm": 15,
+      "max_H_cm": 8,
+      "min_H_cm": 5
+    },
+    "Fan": {
+      "n_views": 7,
+      "std_L_cm": 10.2,
+      "std_W_cm": 5.58,
+      "std_H_cm": 2.24,
+      "max_L_cm": 49,
+      "min_L_cm": 20,
+      "max_W_cm": 34,
+      "min_W_cm": 18,
+      "max_H_cm": 10,
+      "min_H_cm": 5
+    },
+    "Headphones": {
+      "n_views": 8,
+      "std_L_cm": 4.31,
+      "std_W_cm": 4.91,
+      "std_H_cm": 1.73,
+      "max_L_cm": 25,
+      "min_L_cm": 13,
+      "max_W_cm": 25,
+      "min_W_cm": 10,
+      "max_H_cm": 12,
+      "min_H_cm": 7
+    },
+    "Jange": {
+      "n_views": 7,
+      "std_L_cm": 15.24,
+      "std_W_cm": 11.74,
+      "std_H_cm": 5.25,
+      "max_L_cm": 59,
+      "min_L_cm": 20,
+      "max_W_cm": 41,
+      "min_W_cm": 10,
+      "max_H_cm": 22,
+      "min_H_cm": 8
+    },
+    "Lego": {
+      "n_views": 6,
+      "std_L_cm": 14.19,
+      "std_W_cm": 7.84,
+      "std_H_cm": 2.5,
+      "max_L_cm": 45,
+      "min_L_cm": 7,
+      "max_W_cm": 29,
+      "min_W_cm": 5,
+      "max_H_cm": 8,
+      "min_H_cm": 1
+    },
+    "Light": {
+      "n_views": 7,
+      "std_L_cm": 42.76,
+      "std_W_cm": 32.41,
+      "std_H_cm": 14.18,
+      "max_L_cm": 133,
+      "min_L_cm": 16,
+      "max_W_cm": 100,
+      "min_W_cm": 11,
+      "max_H_cm": 46,
+      "min_H_cm": 6
+    },
+    "Massage": {
+      "n_views": 6,
+      "std_L_cm": 28.12,
+      "std_W_cm": 19.61,
+      "std_H_cm": 5.95,
+      "max_L_cm": 90,
+      "min_L_cm": 26,
+      "max_W_cm": 66,
+      "min_W_cm": 24,
+      "max_H_cm": 23,
+      "min_H_cm": 8
+    },
+    "Shoes": {
+      "n_views": 7,
+      "std_L_cm": 10.37,
+      "std_W_cm": 6.92,
+      "std_H_cm": 4.5,
+      "max_L_cm": 47,
+      "min_L_cm": 24,
+      "max_W_cm": 35,
+      "min_W_cm": 15,
+      "max_H_cm": 21,
+      "min_H_cm": 9
+    },
+    "Slovar": {
+      "n_views": 6,
+      "std_L_cm": 84.65,
+      "std_W_cm": 71.13,
+      "std_H_cm": 15.03,
+      "max_L_cm": 196,
+      "min_L_cm": 22,
+      "max_W_cm": 160,
+      "min_W_cm": 15,
+      "max_H_cm": 40,
+      "min_H_cm": 5
+    },
+    "Watch": {
+      "n_views": 5,
+      "std_L_cm": 65.96,
+      "std_W_cm": 37.92,
+      "std_H_cm": 12.9,
+      "max_L_cm": 163,
+      "min_L_cm": 11,
+      "max_W_cm": 98,
+      "min_W_cm": 10,
+      "max_H_cm": 37,
+      "min_H_cm": 6
+    },
+    "Zinger": {
+      "n_views": 8,
+      "std_L_cm": 4.11,
+      "std_W_cm": 3.0,
+      "std_H_cm": 0.76,
+      "max_L_cm": 28,
+      "min_L_cm": 17,
+      "max_W_cm": 17,
+      "min_W_cm": 9,
+      "max_H_cm": 4,
+      "min_H_cm": 2
+    }
+  },
+  "distance_source_dist": {
+    "override": 46,
+    "card_low_confidence": 33,
+    "none": 8,
+    "card": 4
+  },
+  "per_image": [
+    {
+      "image": "Box_v1.HEIC",
+      "object_id": "Box",
+      "gt_dims_cm": [
+        17,
+        9,
+        6
+      ],
+      "pred_dims_cm": [
+        16,
+        10,
+        6
+      ],
+      "abs_errors_cm": [
+        1,
+        1,
+        0
+      ],
+      "distance_m": 0.24,
+      "distance_source": "override",
+      "confidence": 0.8748701391806823,
+      "confidence_level": "high",
+      "processing_time_ms": 13738,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Box_v1_card.HEIC",
+      "object_id": "Box",
+      "gt_dims_cm": [
+        17,
+        9,
+        6
+      ],
+      "pred_dims_cm": [
+        22,
+        16,
+        9
+      ],
+      "abs_errors_cm": [
+        5,
+        7,
+        3
+      ],
+      "distance_m": 0.40024840182648397,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8884373776881305,
+      "confidence_level": "high",
+      "processing_time_ms": 12469,
+      "warnings": [
+        "card_scale_anomaly_0.26x",
+        "card_used_as_fallback_scale=0.26x",
+        "depth_scaled_to_0.40m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Box_v2.HEIC",
+      "object_id": "Box",
+      "gt_dims_cm": [
+        17,
+        9,
+        6
+      ],
+      "pred_dims_cm": [
+        19,
+        12,
+        6
+      ],
+      "abs_errors_cm": [
+        2,
+        3,
+        0
+      ],
+      "distance_m": 0.24,
+      "distance_source": "override",
+      "confidence": 0.8905669577003807,
+      "confidence_level": "high",
+      "processing_time_ms": 11451,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Box_v2_card.HEIC",
+      "object_id": "Box",
+      "gt_dims_cm": [
+        17,
+        9,
+        6
+      ],
+      "pred_dims_cm": [
+        108,
+        65,
+        33
+      ],
+      "abs_errors_cm": [
+        91,
+        56,
+        27
+      ],
+      "distance_m": null,
+      "distance_source": "none",
+      "confidence": 0.8882180186044817,
+      "confidence_level": "high",
+      "processing_time_ms": 10804,
+      "warnings": [
+        "no_distance_reference_found"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Camera_v1.HEIC",
+      "object_id": "Camera",
+      "gt_dims_cm": [
+        14,
+        14,
+        8
+      ],
+      "pred_dims_cm": [
+        16,
+        13,
+        10
+      ],
+      "abs_errors_cm": [
+        2,
+        1,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8565102645173617,
+      "confidence_level": "high",
+      "processing_time_ms": 10979,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Camera_v1_card.HEIC",
+      "object_id": "Camera",
+      "gt_dims_cm": [
+        14,
+        14,
+        8
+      ],
+      "pred_dims_cm": [
+        87,
+        65,
+        58
+      ],
+      "abs_errors_cm": [
+        73,
+        51,
+        50
+      ],
+      "distance_m": null,
+      "distance_source": "none",
+      "confidence": 0.9175541542665702,
+      "confidence_level": "high",
+      "processing_time_ms": 12593,
+      "warnings": [
+        "no_distance_reference_found"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Camera_v2.HEIC",
+      "object_id": "Camera",
+      "gt_dims_cm": [
+        14,
+        14,
+        8
+      ],
+      "pred_dims_cm": [
+        16,
+        13,
+        10
+      ],
+      "abs_errors_cm": [
+        2,
+        1,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8392083172891334,
+      "confidence_level": "high",
+      "processing_time_ms": 11663,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Camera_v2_card.HEIC",
+      "object_id": "Camera",
+      "gt_dims_cm": [
+        14,
+        14,
+        8
+      ],
+      "pred_dims_cm": [
+        24,
+        17,
+        17
+      ],
+      "abs_errors_cm": [
+        10,
+        3,
+        9
+      ],
+      "distance_m": 0.41152300469483566,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9152634931006651,
+      "confidence_level": "high",
+      "processing_time_ms": 12624,
+      "warnings": [
+        "card_scale_anomaly_0.30x",
+        "card_used_as_fallback_scale=0.30x",
+        "depth_scaled_to_0.41m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Camera_v3.HEIC",
+      "object_id": "Camera",
+      "gt_dims_cm": [
+        14,
+        14,
+        8
+      ],
+      "pred_dims_cm": [
+        18,
+        13,
+        10
+      ],
+      "abs_errors_cm": [
+        4,
+        1,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8907707084946799,
+      "confidence_level": "high",
+      "processing_time_ms": 11708,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Camera_v3_card.HEIC",
+      "object_id": "Camera",
+      "gt_dims_cm": [
+        14,
+        14,
+        8
+      ],
+      "pred_dims_cm": [
+        17,
+        13,
+        12
+      ],
+      "abs_errors_cm": [
+        3,
+        1,
+        4
+      ],
+      "distance_m": 0.28094358974358974,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8994431147670126,
+      "confidence_level": "high",
+      "processing_time_ms": 12299,
+      "warnings": [
+        "card_scale_anomaly_0.17x",
+        "card_used_as_fallback_scale=0.17x",
+        "depth_scaled_to_0.28m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Camera_v4_card.HEIC",
+      "object_id": "Camera",
+      "gt_dims_cm": [
+        14,
+        14,
+        8
+      ],
+      "pred_dims_cm": [
+        179,
+        114,
+        45
+      ],
+      "abs_errors_cm": [
+        165,
+        100,
+        37
+      ],
+      "distance_m": null,
+      "distance_source": "none",
+      "confidence": 0.8758994973243417,
+      "confidence_level": "high",
+      "processing_time_ms": 12646,
+      "warnings": [
+        "no_distance_reference_found"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Cards_v1.HEIC",
+      "object_id": "Cards",
+      "gt_dims_cm": [
+        13,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        16,
+        11,
+        9
+      ],
+      "abs_errors_cm": [
+        3,
+        1,
+        1
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8787712545553874,
+      "confidence_level": "high",
+      "processing_time_ms": 12899,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Cards_v1_card.HEIC",
+      "object_id": "Cards",
+      "gt_dims_cm": [
+        13,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        14,
+        9,
+        7
+      ],
+      "abs_errors_cm": [
+        1,
+        1,
+        1
+      ],
+      "distance_m": 0.24656652601969056,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9034603885766659,
+      "confidence_level": "high",
+      "processing_time_ms": 11528,
+      "warnings": [
+        "card_scale_anomaly_0.15x",
+        "card_used_as_fallback_scale=0.15x",
+        "depth_scaled_to_0.25m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Cards_v2.HEIC",
+      "object_id": "Cards",
+      "gt_dims_cm": [
+        13,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        15,
+        10,
+        8
+      ],
+      "abs_errors_cm": [
+        2,
+        0,
+        0
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8638913437551545,
+      "confidence_level": "high",
+      "processing_time_ms": 10951,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Cards_v2_card.HEIC",
+      "object_id": "Cards",
+      "gt_dims_cm": [
+        13,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        23,
+        15,
+        12
+      ],
+      "abs_errors_cm": [
+        10,
+        5,
+        4
+      ],
+      "distance_m": 0.3478349206349206,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8886539111504788,
+      "confidence_level": "high",
+      "processing_time_ms": 12711,
+      "warnings": [
+        "card_scale_anomaly_0.20x",
+        "card_used_as_fallback_scale=0.20x",
+        "depth_scaled_to_0.35m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Cards_v3.HEIC",
+      "object_id": "Cards",
+      "gt_dims_cm": [
+        13,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        15,
+        13,
+        6
+      ],
+      "abs_errors_cm": [
+        2,
+        3,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8851796254819047,
+      "confidence_level": "high",
+      "processing_time_ms": 11563,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Cards_v3_card.HEIC",
+      "object_id": "Cards",
+      "gt_dims_cm": [
+        13,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        16,
+        16,
+        12
+      ],
+      "abs_errors_cm": [
+        3,
+        6,
+        4
+      ],
+      "distance_m": 0.2921813333333333,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8649650007819198,
+      "confidence_level": "high",
+      "processing_time_ms": 12628,
+      "warnings": [
+        "card_scale_anomaly_0.17x",
+        "card_used_as_fallback_scale=0.17x",
+        "depth_scaled_to_0.29m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Cards_v4.HEIC",
+      "object_id": "Cards",
+      "gt_dims_cm": [
+        13,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        13,
+        11,
+        5
+      ],
+      "abs_errors_cm": [
+        0,
+        1,
+        3
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.9006222866976066,
+      "confidence_level": "high",
+      "processing_time_ms": 10919,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Detail_v1.HEIC",
+      "object_id": "Detail",
+      "gt_dims_cm": [
+        31,
+        22,
+        7
+      ],
+      "pred_dims_cm": [
+        20,
+        18,
+        5
+      ],
+      "abs_errors_cm": [
+        11,
+        4,
+        2
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.8833570725783413,
+      "confidence_level": "high",
+      "processing_time_ms": 11739,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Detail_v1_card.HEIC",
+      "object_id": "Detail",
+      "gt_dims_cm": [
+        31,
+        22,
+        7
+      ],
+      "pred_dims_cm": [
+        33,
+        25,
+        8
+      ],
+      "abs_errors_cm": [
+        2,
+        3,
+        1
+      ],
+      "distance_m": 0.4174019047619047,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9186709930259602,
+      "confidence_level": "high",
+      "processing_time_ms": 11788,
+      "warnings": [
+        "card_scale_anomaly_0.24x",
+        "card_used_as_fallback_scale=0.24x",
+        "depth_scaled_to_0.42m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Detail_v2.HEIC",
+      "object_id": "Detail",
+      "gt_dims_cm": [
+        31,
+        22,
+        7
+      ],
+      "pred_dims_cm": [
+        23,
+        16,
+        7
+      ],
+      "abs_errors_cm": [
+        8,
+        6,
+        0
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.8842179872769689,
+      "confidence_level": "high",
+      "processing_time_ms": 13239,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Detail_v2_card.HEIC",
+      "object_id": "Detail",
+      "gt_dims_cm": [
+        31,
+        22,
+        7
+      ],
+      "pred_dims_cm": [
+        29,
+        20,
+        8
+      ],
+      "abs_errors_cm": [
+        2,
+        2,
+        1
+      ],
+      "distance_m": 0.2644174962292609,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9339523919932882,
+      "confidence_level": "high",
+      "processing_time_ms": 13793,
+      "warnings": [
+        "card_scale_anomaly_0.17x",
+        "card_used_as_fallback_scale=0.17x",
+        "depth_scaled_to_0.26m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Detail_v3.HEIC",
+      "object_id": "Detail",
+      "gt_dims_cm": [
+        31,
+        22,
+        7
+      ],
+      "pred_dims_cm": [
+        26,
+        15,
+        8
+      ],
+      "abs_errors_cm": [
+        5,
+        7,
+        1
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.8700974859417716,
+      "confidence_level": "high",
+      "processing_time_ms": 12547,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Detail_v3_card.HEIC",
+      "object_id": "Detail",
+      "gt_dims_cm": [
+        31,
+        22,
+        7
+      ],
+      "pred_dims_cm": [
+        34,
+        24,
+        8
+      ],
+      "abs_errors_cm": [
+        3,
+        2,
+        1
+      ],
+      "distance_m": 0.3358406130268199,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9497986708646096,
+      "confidence_level": "high",
+      "processing_time_ms": 13350,
+      "warnings": [
+        "card_scale_anomaly_0.21x",
+        "card_used_as_fallback_scale=0.21x",
+        "depth_scaled_to_0.34m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Fan_v1.HEIC",
+      "object_id": "Fan",
+      "gt_dims_cm": [
+        22,
+        22,
+        8
+      ],
+      "pred_dims_cm": [
+        20,
+        18,
+        10
+      ],
+      "abs_errors_cm": [
+        2,
+        4,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.880711666332741,
+      "confidence_level": "high",
+      "processing_time_ms": 11486,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Fan_v1_card.HEIC",
+      "object_id": "Fan",
+      "gt_dims_cm": [
+        22,
+        22,
+        8
+      ],
+      "pred_dims_cm": [
+        35,
+        25,
+        6
+      ],
+      "abs_errors_cm": [
+        13,
+        3,
+        2
+      ],
+      "distance_m": 0.37459145299145297,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9111287805326234,
+      "confidence_level": "high",
+      "processing_time_ms": 12114,
+      "warnings": [
+        "card_scale_anomaly_0.22x",
+        "card_used_as_fallback_scale=0.22x",
+        "depth_scaled_to_0.37m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Fan_v2.HEIC",
+      "object_id": "Fan",
+      "gt_dims_cm": [
+        22,
+        22,
+        8
+      ],
+      "pred_dims_cm": [
+        22,
+        21,
+        6
+      ],
+      "abs_errors_cm": [
+        0,
+        1,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.9041242130204221,
+      "confidence_level": "high",
+      "processing_time_ms": 14475,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Fan_v2_card.HEIC",
+      "object_id": "Fan",
+      "gt_dims_cm": [
+        22,
+        22,
+        8
+      ],
+      "pred_dims_cm": [
+        49,
+        34,
+        10
+      ],
+      "abs_errors_cm": [
+        27,
+        12,
+        2
+      ],
+      "distance_m": 0.5171351032448377,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9152133691075839,
+      "confidence_level": "high",
+      "processing_time_ms": 12116,
+      "warnings": [
+        "card_scale_anomaly_0.32x",
+        "card_used_as_fallback_scale=0.32x",
+        "depth_scaled_to_0.52m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Fan_v3_card.HEIC",
+      "object_id": "Fan",
+      "gt_dims_cm": [
+        22,
+        22,
+        8
+      ],
+      "pred_dims_cm": [
+        24,
+        18,
+        9
+      ],
+      "abs_errors_cm": [
+        2,
+        4,
+        1
+      ],
+      "distance_m": 0.2951326599326599,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8962816999533505,
+      "confidence_level": "high",
+      "processing_time_ms": 13523,
+      "warnings": [
+        "card_scale_anomaly_0.16x",
+        "card_used_as_fallback_scale=0.16x",
+        "depth_scaled_to_0.30m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Fan_v4_card.HEIC",
+      "object_id": "Fan",
+      "gt_dims_cm": [
+        22,
+        22,
+        8
+      ],
+      "pred_dims_cm": [
+        36,
+        25,
+        10
+      ],
+      "abs_errors_cm": [
+        14,
+        3,
+        2
+      ],
+      "distance_m": 0.37220552016985137,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.894666179156816,
+      "confidence_level": "high",
+      "processing_time_ms": 13240,
+      "warnings": [
+        "card_scale_anomaly_0.21x",
+        "card_used_as_fallback_scale=0.21x",
+        "depth_scaled_to_0.37m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Fan_v5_card.HEIC",
+      "object_id": "Fan",
+      "gt_dims_cm": [
+        22,
+        22,
+        8
+      ],
+      "pred_dims_cm": [
+        28,
+        21,
+        5
+      ],
+      "abs_errors_cm": [
+        6,
+        1,
+        3
+      ],
+      "distance_m": 0.2730666666666666,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9271772223002717,
+      "confidence_level": "high",
+      "processing_time_ms": 14054,
+      "warnings": [
+        "card_scale_anomaly_0.15x",
+        "card_used_as_fallback_scale=0.15x",
+        "depth_scaled_to_0.27m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Headphones_v1.HEIC",
+      "object_id": "Headphones",
+      "gt_dims_cm": [
+        11,
+        11,
+        8
+      ],
+      "pred_dims_cm": [
+        13,
+        12,
+        9
+      ],
+      "abs_errors_cm": [
+        2,
+        1,
+        1
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8896121815021742,
+      "confidence_level": "high",
+      "processing_time_ms": 12256,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Headphones_v1_card.HEIC",
+      "object_id": "Headphones",
+      "gt_dims_cm": [
+        11,
+        11,
+        8
+      ],
+      "pred_dims_cm": [
+        25,
+        25,
+        7
+      ],
+      "abs_errors_cm": [
+        14,
+        14,
+        1
+      ],
+      "distance_m": 0.44950974358974355,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9259680122995291,
+      "confidence_level": "high",
+      "processing_time_ms": 11830,
+      "warnings": [
+        "card_scale_anomaly_0.26x",
+        "card_used_as_fallback_scale=0.26x",
+        "depth_scaled_to_0.45m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Headphones_v2.HEIC",
+      "object_id": "Headphones",
+      "gt_dims_cm": [
+        11,
+        11,
+        8
+      ],
+      "pred_dims_cm": [
+        13,
+        13,
+        10
+      ],
+      "abs_errors_cm": [
+        2,
+        2,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8659294049737656,
+      "confidence_level": "high",
+      "processing_time_ms": 12596,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Headphones_v2_card.HEIC",
+      "object_id": "Headphones",
+      "gt_dims_cm": [
+        11,
+        11,
+        8
+      ],
+      "pred_dims_cm": [
+        18,
+        18,
+        10
+      ],
+      "abs_errors_cm": [
+        7,
+        7,
+        2
+      ],
+      "distance_m": 0.3124934046345811,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9362511211189863,
+      "confidence_level": "high",
+      "processing_time_ms": 12869,
+      "warnings": [
+        "card_scale_anomaly_0.19x",
+        "card_used_as_fallback_scale=0.19x",
+        "depth_scaled_to_0.31m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Headphones_v3.HEIC",
+      "object_id": "Headphones",
+      "gt_dims_cm": [
+        11,
+        11,
+        8
+      ],
+      "pred_dims_cm": [
+        13,
+        10,
+        10
+      ],
+      "abs_errors_cm": [
+        2,
+        1,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8574507416153951,
+      "confidence_level": "high",
+      "processing_time_ms": 11266,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Headphones_v3_card.HEIC",
+      "object_id": "Headphones",
+      "gt_dims_cm": [
+        11,
+        11,
+        8
+      ],
+      "pred_dims_cm": [
+        19,
+        18,
+        7
+      ],
+      "abs_errors_cm": [
+        8,
+        7,
+        1
+      ],
+      "distance_m": 0.37459145299145297,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9356448931532955,
+      "confidence_level": "high",
+      "processing_time_ms": 12267,
+      "warnings": [
+        "card_scale_anomaly_0.24x",
+        "card_used_as_fallback_scale=0.24x",
+        "depth_scaled_to_0.37m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Headphones_v4.HEIC",
+      "object_id": "Headphones",
+      "gt_dims_cm": [
+        11,
+        11,
+        8
+      ],
+      "pred_dims_cm": [
+        13,
+        12,
+        8
+      ],
+      "abs_errors_cm": [
+        2,
+        1,
+        0
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8840884006145417,
+      "confidence_level": "high",
+      "processing_time_ms": 12419,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Headphones_v5.HEIC",
+      "object_id": "Headphones",
+      "gt_dims_cm": [
+        11,
+        11,
+        8
+      ],
+      "pred_dims_cm": [
+        17,
+        13,
+        12
+      ],
+      "abs_errors_cm": [
+        6,
+        2,
+        4
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8860310061636454,
+      "confidence_level": "high",
+      "processing_time_ms": 13077,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Jange_v1.HEIC",
+      "object_id": "Jange",
+      "gt_dims_cm": [
+        28,
+        12,
+        8
+      ],
+      "pred_dims_cm": [
+        20,
+        20,
+        12
+      ],
+      "abs_errors_cm": [
+        8,
+        8,
+        4
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8921788130138186,
+      "confidence_level": "high",
+      "processing_time_ms": 12245,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Jange_v1_card.HEIC",
+      "object_id": "Jange",
+      "gt_dims_cm": [
+        28,
+        12,
+        8
+      ],
+      "pred_dims_cm": [
+        45,
+        41,
+        22
+      ],
+      "abs_errors_cm": [
+        17,
+        29,
+        14
+      ],
+      "distance_m": 0.6640484848484848,
+      "distance_source": "card",
+      "confidence": 0.914267264026712,
+      "confidence_level": "high",
+      "processing_time_ms": 12804,
+      "warnings": [
+        "distance_from_card_0.66m",
+        "depth_scaled_to_0.66m_via_card"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Jange_v2.HEIC",
+      "object_id": "Jange",
+      "gt_dims_cm": [
+        28,
+        12,
+        8
+      ],
+      "pred_dims_cm": [
+        21,
+        10,
+        9
+      ],
+      "abs_errors_cm": [
+        7,
+        2,
+        1
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8586831795253784,
+      "confidence_level": "high",
+      "processing_time_ms": 12104,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Jange_v2_card.HEIC",
+      "object_id": "Jange",
+      "gt_dims_cm": [
+        28,
+        12,
+        8
+      ],
+      "pred_dims_cm": [
+        59,
+        27,
+        15
+      ],
+      "abs_errors_cm": [
+        31,
+        15,
+        7
+      ],
+      "distance_m": 0.5673423948220064,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9099918975270458,
+      "confidence_level": "high",
+      "processing_time_ms": 13101,
+      "warnings": [
+        "card_scale_anomaly_0.30x",
+        "card_used_as_fallback_scale=0.30x",
+        "depth_scaled_to_0.57m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Jange_v3.HEIC",
+      "object_id": "Jange",
+      "gt_dims_cm": [
+        28,
+        12,
+        8
+      ],
+      "pred_dims_cm": [
+        23,
+        10,
+        8
+      ],
+      "abs_errors_cm": [
+        5,
+        2,
+        0
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8889753783536076,
+      "confidence_level": "high",
+      "processing_time_ms": 11166,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Jange_v3_card.HEIC",
+      "object_id": "Jange",
+      "gt_dims_cm": [
+        28,
+        12,
+        8
+      ],
+      "pred_dims_cm": [
+        24,
+        10,
+        8
+      ],
+      "abs_errors_cm": [
+        4,
+        2,
+        0
+      ],
+      "distance_m": 0.23188994708994706,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9184222866678613,
+      "confidence_level": "high",
+      "processing_time_ms": 13958,
+      "warnings": [
+        "card_scale_anomaly_0.13x",
+        "card_used_as_fallback_scale=0.13x",
+        "depth_scaled_to_0.23m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Jange_v4.HEIC",
+      "object_id": "Jange",
+      "gt_dims_cm": [
+        28,
+        12,
+        8
+      ],
+      "pred_dims_cm": [
+        22,
+        13,
+        8
+      ],
+      "abs_errors_cm": [
+        6,
+        1,
+        0
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.8643439856236399,
+      "confidence_level": "high",
+      "processing_time_ms": 12690,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Lego_v1.HEIC",
+      "object_id": "Lego",
+      "gt_dims_cm": [
+        38,
+        26,
+        7
+      ],
+      "pred_dims_cm": [
+        7,
+        5,
+        1
+      ],
+      "abs_errors_cm": [
+        31,
+        21,
+        6
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.7813249429824186,
+      "confidence_level": "high",
+      "processing_time_ms": 10673,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Lego_v1_card.HEIC",
+      "object_id": "Lego",
+      "gt_dims_cm": [
+        38,
+        26,
+        7
+      ],
+      "pred_dims_cm": [
+        42,
+        29,
+        7
+      ],
+      "abs_errors_cm": [
+        4,
+        3,
+        0
+      ],
+      "distance_m": 0.4637798941798941,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8842606586460158,
+      "confidence_level": "high",
+      "processing_time_ms": 12731,
+      "warnings": [
+        "card_scale_anomaly_0.31x",
+        "card_used_as_fallback_scale=0.31x",
+        "depth_scaled_to_0.46m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Lego_v2.HEIC",
+      "object_id": "Lego",
+      "gt_dims_cm": [
+        38,
+        26,
+        7
+      ],
+      "pred_dims_cm": [
+        20,
+        18,
+        4
+      ],
+      "abs_errors_cm": [
+        18,
+        8,
+        3
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.7876930517796994,
+      "confidence_level": "high",
+      "processing_time_ms": 13000,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Lego_v2_card.HEIC",
+      "object_id": "Lego",
+      "gt_dims_cm": [
+        38,
+        26,
+        7
+      ],
+      "pred_dims_cm": [
+        26,
+        15,
+        6
+      ],
+      "abs_errors_cm": [
+        12,
+        11,
+        1
+      ],
+      "distance_m": 0.27053827160493826,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8956034847452288,
+      "confidence_level": "high",
+      "processing_time_ms": 12204,
+      "warnings": [
+        "card_scale_anomaly_0.16x",
+        "card_used_as_fallback_scale=0.16x",
+        "depth_scaled_to_0.27m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Lego_v3.HEIC",
+      "object_id": "Lego",
+      "gt_dims_cm": [
+        38,
+        26,
+        7
+      ],
+      "pred_dims_cm": [
+        24,
+        18,
+        8
+      ],
+      "abs_errors_cm": [
+        14,
+        8,
+        1
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.9096601081597944,
+      "confidence_level": "high",
+      "processing_time_ms": 12352,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Lego_v3_card.HEIC",
+      "object_id": "Lego",
+      "gt_dims_cm": [
+        38,
+        26,
+        7
+      ],
+      "pred_dims_cm": [
+        45,
+        21,
+        6
+      ],
+      "abs_errors_cm": [
+        7,
+        5,
+        1
+      ],
+      "distance_m": null,
+      "distance_source": "none",
+      "confidence": 0.8861874251042343,
+      "confidence_level": "high",
+      "processing_time_ms": 11649,
+      "warnings": [
+        "no_distance_reference_found"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Light_v1.HEIC",
+      "object_id": "Light",
+      "gt_dims_cm": [
+        17,
+        10,
+        7
+      ],
+      "pred_dims_cm": [
+        16,
+        13,
+        11
+      ],
+      "abs_errors_cm": [
+        1,
+        3,
+        4
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.8965483261061338,
+      "confidence_level": "high",
+      "processing_time_ms": 11640,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Light_v1_card.HEIC",
+      "object_id": "Light",
+      "gt_dims_cm": [
+        17,
+        10,
+        7
+      ],
+      "pred_dims_cm": [
+        29,
+        23,
+        15
+      ],
+      "abs_errors_cm": [
+        12,
+        13,
+        8
+      ],
+      "distance_m": 0.5264528528528528,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8734042802442497,
+      "confidence_level": "high",
+      "processing_time_ms": 12470,
+      "warnings": [
+        "card_scale_anomaly_0.38x",
+        "card_used_as_fallback_scale=0.38x",
+        "depth_scaled_to_0.53m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Light_v2.HEIC",
+      "object_id": "Light",
+      "gt_dims_cm": [
+        17,
+        10,
+        7
+      ],
+      "pred_dims_cm": [
+        18,
+        12,
+        9
+      ],
+      "abs_errors_cm": [
+        1,
+        2,
+        2
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.7743669700301463,
+      "confidence_level": "high",
+      "processing_time_ms": 12532,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Light_v2_card.HEIC",
+      "object_id": "Light",
+      "gt_dims_cm": [
+        17,
+        10,
+        7
+      ],
+      "pred_dims_cm": [
+        133,
+        100,
+        46
+      ],
+      "abs_errors_cm": [
+        116,
+        90,
+        39
+      ],
+      "distance_m": null,
+      "distance_source": "none",
+      "confidence": 0.9146135029070506,
+      "confidence_level": "high",
+      "processing_time_ms": 13368,
+      "warnings": [
+        "no_distance_reference_found"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Light_v3.HEIC",
+      "object_id": "Light",
+      "gt_dims_cm": [
+        17,
+        10,
+        7
+      ],
+      "pred_dims_cm": [
+        17,
+        11,
+        7
+      ],
+      "abs_errors_cm": [
+        0,
+        1,
+        0
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.8564784789264119,
+      "confidence_level": "high",
+      "processing_time_ms": 13279,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Light_v3_card.HEIC",
+      "object_id": "Light",
+      "gt_dims_cm": [
+        17,
+        10,
+        7
+      ],
+      "pred_dims_cm": [
+        30,
+        22,
+        8
+      ],
+      "abs_errors_cm": [
+        13,
+        12,
+        1
+      ],
+      "distance_m": 0.4565333333333333,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9060596221796104,
+      "confidence_level": "high",
+      "processing_time_ms": 12257,
+      "warnings": [
+        "card_scale_anomaly_0.28x",
+        "card_used_as_fallback_scale=0.28x",
+        "depth_scaled_to_0.46m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Light_v4.HEIC",
+      "object_id": "Light",
+      "gt_dims_cm": [
+        17,
+        10,
+        7
+      ],
+      "pred_dims_cm": [
+        16,
+        11,
+        6
+      ],
+      "abs_errors_cm": [
+        1,
+        1,
+        1
+      ],
+      "distance_m": 0.245,
+      "distance_source": "override",
+      "confidence": 0.8778791037081395,
+      "confidence_level": "high",
+      "processing_time_ms": 11821,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Massage_v1.HEIC",
+      "object_id": "Massage",
+      "gt_dims_cm": [
+        39,
+        33,
+        19
+      ],
+      "pred_dims_cm": [
+        28,
+        24,
+        10
+      ],
+      "abs_errors_cm": [
+        11,
+        9,
+        9
+      ],
+      "distance_m": 0.305,
+      "distance_source": "override",
+      "confidence": 0.8741002538772329,
+      "confidence_level": "high",
+      "processing_time_ms": 13891,
+      "warnings": [
+        "depth_scaled_to_0.30m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Massage_v1_card.HEIC",
+      "object_id": "Massage",
+      "gt_dims_cm": [
+        39,
+        33,
+        19
+      ],
+      "pred_dims_cm": [
+        83,
+        63,
+        20
+      ],
+      "abs_errors_cm": [
+        44,
+        30,
+        1
+      ],
+      "distance_m": 0.768898245614035,
+      "distance_source": "card",
+      "confidence": 0.8816650659064673,
+      "confidence_level": "high",
+      "processing_time_ms": 12958,
+      "warnings": [
+        "distance_from_card_0.77m",
+        "depth_scaled_to_0.77m_via_card"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Massage_v2.HEIC",
+      "object_id": "Massage",
+      "gt_dims_cm": [
+        39,
+        33,
+        19
+      ],
+      "pred_dims_cm": [
+        35,
+        24,
+        8
+      ],
+      "abs_errors_cm": [
+        4,
+        9,
+        11
+      ],
+      "distance_m": 0.305,
+      "distance_source": "override",
+      "confidence": 0.88557622768681,
+      "confidence_level": "high",
+      "processing_time_ms": 12742,
+      "warnings": [
+        "depth_scaled_to_0.30m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Massage_v2_card.HEIC",
+      "object_id": "Massage",
+      "gt_dims_cm": [
+        39,
+        33,
+        19
+      ],
+      "pred_dims_cm": [
+        90,
+        66,
+        23
+      ],
+      "abs_errors_cm": [
+        51,
+        33,
+        4
+      ],
+      "distance_m": 0.8230460093896713,
+      "distance_source": "card",
+      "confidence": 0.914139832204717,
+      "confidence_level": "high",
+      "processing_time_ms": 13650,
+      "warnings": [
+        "distance_from_card_0.82m",
+        "depth_scaled_to_0.82m_via_card"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Massage_v3.HEIC",
+      "object_id": "Massage",
+      "gt_dims_cm": [
+        39,
+        33,
+        19
+      ],
+      "pred_dims_cm": [
+        26,
+        26,
+        12
+      ],
+      "abs_errors_cm": [
+        13,
+        7,
+        7
+      ],
+      "distance_m": 0.305,
+      "distance_source": "override",
+      "confidence": 0.8763031336246636,
+      "confidence_level": "high",
+      "processing_time_ms": 13115,
+      "warnings": [
+        "depth_scaled_to_0.30m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Massage_v3_card.HEIC",
+      "object_id": "Massage",
+      "gt_dims_cm": [
+        39,
+        33,
+        19
+      ],
+      "pred_dims_cm": [
+        49,
+        37,
+        12
+      ],
+      "abs_errors_cm": [
+        10,
+        4,
+        7
+      ],
+      "distance_m": 0.43937042606516286,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9041835992252343,
+      "confidence_level": "high",
+      "processing_time_ms": 12692,
+      "warnings": [
+        "card_scale_anomaly_0.30x",
+        "card_used_as_fallback_scale=0.30x",
+        "depth_scaled_to_0.44m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Shoes_v1.HEIC",
+      "object_id": "Shoes",
+      "gt_dims_cm": [
+        34,
+        20,
+        12
+      ],
+      "pred_dims_cm": [
+        25,
+        20,
+        9
+      ],
+      "abs_errors_cm": [
+        9,
+        0,
+        3
+      ],
+      "distance_m": 0.27,
+      "distance_source": "override",
+      "confidence": 0.8775479429139692,
+      "confidence_level": "high",
+      "processing_time_ms": 13416,
+      "warnings": [
+        "depth_scaled_to_0.27m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Shoes_v1_card.HEIC",
+      "object_id": "Shoes",
+      "gt_dims_cm": [
+        34,
+        20,
+        12
+      ],
+      "pred_dims_cm": [
+        46,
+        35,
+        18
+      ],
+      "abs_errors_cm": [
+        12,
+        15,
+        6
+      ],
+      "distance_m": 0.5673423948220064,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9104451579617359,
+      "confidence_level": "high",
+      "processing_time_ms": 13073,
+      "warnings": [
+        "card_scale_anomaly_0.36x",
+        "card_used_as_fallback_scale=0.36x",
+        "depth_scaled_to_0.57m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Shoes_v2.HEIC",
+      "object_id": "Shoes",
+      "gt_dims_cm": [
+        34,
+        20,
+        12
+      ],
+      "pred_dims_cm": [
+        25,
+        17,
+        17
+      ],
+      "abs_errors_cm": [
+        9,
+        3,
+        5
+      ],
+      "distance_m": 0.27,
+      "distance_source": "override",
+      "confidence": 0.8863552758764457,
+      "confidence_level": "high",
+      "processing_time_ms": 12093,
+      "warnings": [
+        "depth_scaled_to_0.27m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Shoes_v2_card.HEIC",
+      "object_id": "Shoes",
+      "gt_dims_cm": [
+        34,
+        20,
+        12
+      ],
+      "pred_dims_cm": [
+        47,
+        28,
+        21
+      ],
+      "abs_errors_cm": [
+        13,
+        8,
+        9
+      ],
+      "distance_m": 0.49106106442577024,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8892818095060149,
+      "confidence_level": "high",
+      "processing_time_ms": 13950,
+      "warnings": [
+        "card_scale_anomaly_0.29x",
+        "card_used_as_fallback_scale=0.29x",
+        "depth_scaled_to_0.49m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Shoes_v3.HEIC",
+      "object_id": "Shoes",
+      "gt_dims_cm": [
+        34,
+        20,
+        12
+      ],
+      "pred_dims_cm": [
+        24,
+        24,
+        14
+      ],
+      "abs_errors_cm": [
+        10,
+        4,
+        2
+      ],
+      "distance_m": 0.27,
+      "distance_source": "override",
+      "confidence": 0.8841477053912334,
+      "confidence_level": "high",
+      "processing_time_ms": 13539,
+      "warnings": [
+        "depth_scaled_to_0.27m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Shoes_v3_card.HEIC",
+      "object_id": "Shoes",
+      "gt_dims_cm": [
+        34,
+        20,
+        12
+      ],
+      "pred_dims_cm": [
+        28,
+        20,
+        9
+      ],
+      "abs_errors_cm": [
+        6,
+        0,
+        3
+      ],
+      "distance_m": 0.3301483992467043,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9274925840646111,
+      "confidence_level": "high",
+      "processing_time_ms": 12139,
+      "warnings": [
+        "card_scale_anomaly_0.20x",
+        "card_used_as_fallback_scale=0.20x",
+        "depth_scaled_to_0.33m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Shoes_v4.HEIC",
+      "object_id": "Shoes",
+      "gt_dims_cm": [
+        34,
+        20,
+        12
+      ],
+      "pred_dims_cm": [
+        25,
+        15,
+        14
+      ],
+      "abs_errors_cm": [
+        9,
+        5,
+        2
+      ],
+      "distance_m": 0.27,
+      "distance_source": "override",
+      "confidence": 0.9003940754488307,
+      "confidence_level": "high",
+      "processing_time_ms": 13199,
+      "warnings": [
+        "depth_scaled_to_0.27m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Slovar_v1.HEIC",
+      "object_id": "Slovar",
+      "gt_dims_cm": [
+        27,
+        22,
+        6
+      ],
+      "pred_dims_cm": [
+        23,
+        18,
+        5
+      ],
+      "abs_errors_cm": [
+        4,
+        4,
+        1
+      ],
+      "distance_m": 0.24,
+      "distance_source": "override",
+      "confidence": 0.8936886822886212,
+      "confidence_level": "high",
+      "processing_time_ms": 13333,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Slovar_v1_card.HEIC",
+      "object_id": "Slovar",
+      "gt_dims_cm": [
+        27,
+        22,
+        6
+      ],
+      "pred_dims_cm": [
+        196,
+        156,
+        40
+      ],
+      "abs_errors_cm": [
+        169,
+        134,
+        34
+      ],
+      "distance_m": null,
+      "distance_source": "none",
+      "confidence": 0.8620071383100456,
+      "confidence_level": "high",
+      "processing_time_ms": 14045,
+      "warnings": [
+        "no_distance_reference_found"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Slovar_v2.HEIC",
+      "object_id": "Slovar",
+      "gt_dims_cm": [
+        27,
+        22,
+        6
+      ],
+      "pred_dims_cm": [
+        24,
+        18,
+        6
+      ],
+      "abs_errors_cm": [
+        3,
+        4,
+        0
+      ],
+      "distance_m": 0.24,
+      "distance_source": "override",
+      "confidence": 0.8851026606609502,
+      "confidence_level": "high",
+      "processing_time_ms": 13849,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Slovar_v2_card.HEIC",
+      "object_id": "Slovar",
+      "gt_dims_cm": [
+        27,
+        22,
+        6
+      ],
+      "pred_dims_cm": [
+        45,
+        32,
+        8
+      ],
+      "abs_errors_cm": [
+        18,
+        10,
+        2
+      ],
+      "distance_m": 0.4086452214452214,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.9044028931671846,
+      "confidence_level": "high",
+      "processing_time_ms": 14342,
+      "warnings": [
+        "card_scale_anomaly_0.26x",
+        "card_used_as_fallback_scale=0.26x",
+        "depth_scaled_to_0.41m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Slovar_v3.HEIC",
+      "object_id": "Slovar",
+      "gt_dims_cm": [
+        27,
+        22,
+        6
+      ],
+      "pred_dims_cm": [
+        22,
+        15,
+        6
+      ],
+      "abs_errors_cm": [
+        5,
+        7,
+        0
+      ],
+      "distance_m": 0.24,
+      "distance_source": "override",
+      "confidence": 0.874433163660232,
+      "confidence_level": "high",
+      "processing_time_ms": 14861,
+      "warnings": [
+        "depth_scaled_to_0.24m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Slovar_v3_card.HEIC",
+      "object_id": "Slovar",
+      "gt_dims_cm": [
+        27,
+        22,
+        6
+      ],
+      "pred_dims_cm": [
+        187,
+        160,
+        29
+      ],
+      "abs_errors_cm": [
+        160,
+        138,
+        23
+      ],
+      "distance_m": null,
+      "distance_source": "none",
+      "confidence": 0.8971931791248382,
+      "confidence_level": "high",
+      "processing_time_ms": 14500,
+      "warnings": [
+        "no_distance_reference_found"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Watch_v1.HEIC",
+      "object_id": "Watch",
+      "gt_dims_cm": [
+        12,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        15,
+        12,
+        6
+      ],
+      "abs_errors_cm": [
+        3,
+        2,
+        2
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.9058507318762474,
+      "confidence_level": "high",
+      "processing_time_ms": 12411,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Watch_v1_card.HEIC",
+      "object_id": "Watch",
+      "gt_dims_cm": [
+        12,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        25,
+        21,
+        14
+      ],
+      "abs_errors_cm": [
+        13,
+        11,
+        6
+      ],
+      "distance_m": 0.656587265917603,
+      "distance_source": "card",
+      "confidence": 0.9072717860706105,
+      "confidence_level": "high",
+      "processing_time_ms": 11412,
+      "warnings": [
+        "distance_from_card_0.66m",
+        "depth_scaled_to_0.66m_via_card"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Watch_v2.HEIC",
+      "object_id": "Watch",
+      "gt_dims_cm": [
+        12,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        13,
+        12,
+        9
+      ],
+      "abs_errors_cm": [
+        1,
+        2,
+        1
+      ],
+      "distance_m": 0.25,
+      "distance_source": "override",
+      "confidence": 0.913432442533749,
+      "confidence_level": "high",
+      "processing_time_ms": 12137,
+      "warnings": [
+        "depth_scaled_to_0.25m_via_override"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Watch_v2_card.HEIC",
+      "object_id": "Watch",
+      "gt_dims_cm": [
+        12,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        11,
+        10,
+        7
+      ],
+      "abs_errors_cm": [
+        1,
+        0,
+        1
+      ],
+      "distance_m": 0.2424741355463347,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8906352423951223,
+      "confidence_level": "high",
+      "processing_time_ms": 12546,
+      "warnings": [
+        "card_scale_anomaly_0.15x",
+        "card_used_as_fallback_scale=0.15x",
+        "depth_scaled_to_0.24m_via_card_low_confidence"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Watch_v3_card.HEIC",
+      "object_id": "Watch",
+      "gt_dims_cm": [
+        12,
+        10,
+        8
+      ],
+      "pred_dims_cm": [
+        163,
+        98,
+        37
+      ],
+      "abs_errors_cm": [
+        151,
+        88,
+        29
+      ],
+      "distance_m": null,
+      "distance_source": "none",
+      "confidence": 0.8664394038685075,
+      "confidence_level": "high",
+      "processing_time_ms": 13236,
+      "warnings": [
+        "no_distance_reference_found"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Zinger_v.HEIC",
+      "object_id": "Zinger",
+      "gt_dims_cm": [
+        18,
+        13,
+        3
+      ],
+      "pred_dims_cm": [
+        17,
+        10,
+        3
+      ],
+      "abs_errors_cm": [
+        1,
+        3,
+        0
+      ],
+      "distance_m": 0.225,
+      "distance_source": "override",
+      "confidence": 0.7897116383374225,
+      "confidence_level": "high",
+      "processing_time_ms": 13020,
+      "warnings": [
+        "depth_scaled_to_0.23m_via_override",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Zinger_v1.HEIC",
+      "object_id": "Zinger",
+      "gt_dims_cm": [
+        18,
+        13,
+        3
+      ],
+      "pred_dims_cm": [
+        18,
+        11,
+        2
+      ],
+      "abs_errors_cm": [
+        0,
+        2,
+        1
+      ],
+      "distance_m": 0.225,
+      "distance_source": "override",
+      "confidence": 0.7986395009841901,
+      "confidence_level": "high",
+      "processing_time_ms": 12204,
+      "warnings": [
+        "depth_scaled_to_0.23m_via_override",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Zinger_v1_card.HEIC",
+      "object_id": "Zinger",
+      "gt_dims_cm": [
+        18,
+        13,
+        3
+      ],
+      "pred_dims_cm": [
+        26,
+        16,
+        4
+      ],
+      "abs_errors_cm": [
+        8,
+        3,
+        1
+      ],
+      "distance_m": 0.3437427450980392,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8093698811708919,
+      "confidence_level": "high",
+      "processing_time_ms": 12444,
+      "warnings": [
+        "card_scale_anomaly_0.20x",
+        "card_used_as_fallback_scale=0.20x",
+        "depth_scaled_to_0.34m_via_card_low_confidence",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Zinger_v2.HEIC",
+      "object_id": "Zinger",
+      "gt_dims_cm": [
+        18,
+        13,
+        3
+      ],
+      "pred_dims_cm": [
+        19,
+        9,
+        3
+      ],
+      "abs_errors_cm": [
+        1,
+        4,
+        0
+      ],
+      "distance_m": 0.225,
+      "distance_source": "override",
+      "confidence": 0.7779019662184677,
+      "confidence_level": "high",
+      "processing_time_ms": 12290,
+      "warnings": [
+        "depth_scaled_to_0.23m_via_override",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Zinger_v2_card.HEIC",
+      "object_id": "Zinger",
+      "gt_dims_cm": [
+        18,
+        13,
+        3
+      ],
+      "pred_dims_cm": [
+        28,
+        17,
+        4
+      ],
+      "abs_errors_cm": [
+        10,
+        4,
+        1
+      ],
+      "distance_m": 0.3629581780538302,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.7993391004493565,
+      "confidence_level": "high",
+      "processing_time_ms": 11972,
+      "warnings": [
+        "card_scale_anomaly_0.21x",
+        "card_used_as_fallback_scale=0.21x",
+        "depth_scaled_to_0.36m_via_card_low_confidence",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Zinger_v3.HEIC",
+      "object_id": "Zinger",
+      "gt_dims_cm": [
+        18,
+        13,
+        3
+      ],
+      "pred_dims_cm": [
+        18,
+        11,
+        2
+      ],
+      "abs_errors_cm": [
+        0,
+        2,
+        1
+      ],
+      "distance_m": 0.225,
+      "distance_source": "override",
+      "confidence": 0.8100404694787556,
+      "confidence_level": "high",
+      "processing_time_ms": 11872,
+      "warnings": [
+        "depth_scaled_to_0.23m_via_override",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Zinger_v3_card.HEIC",
+      "object_id": "Zinger",
+      "gt_dims_cm": [
+        18,
+        13,
+        3
+      ],
+      "pred_dims_cm": [
+        23,
+        14,
+        3
+      ],
+      "abs_errors_cm": [
+        5,
+        1,
+        0
+      ],
+      "distance_m": 0.27826793650793646,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8130235879894138,
+      "confidence_level": "high",
+      "processing_time_ms": 12676,
+      "warnings": [
+        "card_scale_anomaly_0.16x",
+        "card_used_as_fallback_scale=0.16x",
+        "depth_scaled_to_0.28m_via_card_low_confidence",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    },
+    {
+      "image": "Zinger_v4_card.HEIC",
+      "object_id": "Zinger",
+      "gt_dims_cm": [
+        18,
+        13,
+        3
+      ],
+      "pred_dims_cm": [
+        23,
+        15,
+        3
+      ],
+      "abs_errors_cm": [
+        5,
+        2,
+        0
+      ],
+      "distance_m": 0.32107838827838825,
+      "distance_source": "card_low_confidence",
+      "confidence": 0.8161654592719157,
+      "confidence_level": "high",
+      "processing_time_ms": 12583,
+      "warnings": [
+        "card_scale_anomaly_0.19x",
+        "card_used_as_fallback_scale=0.19x",
+        "depth_scaled_to_0.32m_via_card_low_confidence",
+        "H_too_small"
+      ],
+      "status": "completed",
+      "error": null
+    }
+  ]
+}

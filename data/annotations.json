@@ -1,0 +1,776 @@
+[
+  {
+    "image": "Box_v1.HEIC",
+    "object_id": "Box",
+    "length_cm": 17,
+    "width_cm": 9,
+    "height_cm": 6,
+    "distance_m": 0.24,
+    "_comment": "Коробка (17×9×5,5); без карты, distance_m=0.240 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Box_v1_card.HEIC",
+    "object_id": "Box",
+    "length_cm": 17,
+    "width_cm": 9,
+    "height_cm": 6,
+    "_comment": "Коробка (17×9×5,5); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Box_v2.HEIC",
+    "object_id": "Box",
+    "length_cm": 17,
+    "width_cm": 9,
+    "height_cm": 6,
+    "distance_m": 0.24,
+    "_comment": "Коробка (17×9×5,5); без карты, distance_m=0.240 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Box_v2_card.HEIC",
+    "object_id": "Box",
+    "length_cm": 17,
+    "width_cm": 9,
+    "height_cm": 6,
+    "_comment": "Коробка (17×9×5,5); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Camera_v1.HEIC",
+    "object_id": "Camera",
+    "length_cm": 14,
+    "width_cm": 14,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Камера (≈ Logitech C270) (13,5×13,5×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Camera_v1_card.HEIC",
+    "object_id": "Camera",
+    "length_cm": 14,
+    "width_cm": 14,
+    "height_cm": 8,
+    "_comment": "Камера (≈ Logitech C270) (13,5×13,5×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Camera_v2.HEIC",
+    "object_id": "Camera",
+    "length_cm": 14,
+    "width_cm": 14,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Камера (≈ Logitech C270) (13,5×13,5×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Camera_v2_card.HEIC",
+    "object_id": "Camera",
+    "length_cm": 14,
+    "width_cm": 14,
+    "height_cm": 8,
+    "_comment": "Камера (≈ Logitech C270) (13,5×13,5×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Camera_v3.HEIC",
+    "object_id": "Camera",
+    "length_cm": 14,
+    "width_cm": 14,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Камера (≈ Logitech C270) (13,5×13,5×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Camera_v3_card.HEIC",
+    "object_id": "Camera",
+    "length_cm": 14,
+    "width_cm": 14,
+    "height_cm": 8,
+    "_comment": "Камера (≈ Logitech C270) (13,5×13,5×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Camera_v4_card.HEIC",
+    "object_id": "Camera",
+    "length_cm": 14,
+    "width_cm": 14,
+    "height_cm": 8,
+    "_comment": "Камера (≈ Logitech C270) (13,5×13,5×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Cards_v1.HEIC",
+    "object_id": "Cards",
+    "length_cm": 13,
+    "width_cm": 10,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Карточки (исходно H>W, после сортировки L≥W≥H) (13×7,5×10); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Cards_v1_card.HEIC",
+    "object_id": "Cards",
+    "length_cm": 13,
+    "width_cm": 10,
+    "height_cm": 8,
+    "_comment": "Карточки (исходно H>W, после сортировки L≥W≥H) (13×7,5×10); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Cards_v2.HEIC",
+    "object_id": "Cards",
+    "length_cm": 13,
+    "width_cm": 10,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Карточки (исходно H>W, после сортировки L≥W≥H) (13×7,5×10); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Cards_v2_card.HEIC",
+    "object_id": "Cards",
+    "length_cm": 13,
+    "width_cm": 10,
+    "height_cm": 8,
+    "_comment": "Карточки (исходно H>W, после сортировки L≥W≥H) (13×7,5×10); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Cards_v3.HEIC",
+    "object_id": "Cards",
+    "length_cm": 13,
+    "width_cm": 10,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Карточки (исходно H>W, после сортировки L≥W≥H) (13×7,5×10); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Cards_v3_card.HEIC",
+    "object_id": "Cards",
+    "length_cm": 13,
+    "width_cm": 10,
+    "height_cm": 8,
+    "_comment": "Карточки (исходно H>W, после сортировки L≥W≥H) (13×7,5×10); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Cards_v4.HEIC",
+    "object_id": "Cards",
+    "length_cm": 13,
+    "width_cm": 10,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Карточки (исходно H>W, после сортировки L≥W≥H) (13×7,5×10); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Detail_v1.HEIC",
+    "object_id": "Detail",
+    "length_cm": 31,
+    "width_cm": 22,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Набор для машины (30,5×22×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Detail_v1_card.HEIC",
+    "object_id": "Detail",
+    "length_cm": 31,
+    "width_cm": 22,
+    "height_cm": 7,
+    "_comment": "Набор для машины (30,5×22×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Detail_v2.HEIC",
+    "object_id": "Detail",
+    "length_cm": 31,
+    "width_cm": 22,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Набор для машины (30,5×22×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Detail_v2_card.HEIC",
+    "object_id": "Detail",
+    "length_cm": 31,
+    "width_cm": 22,
+    "height_cm": 7,
+    "_comment": "Набор для машины (30,5×22×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Detail_v3.HEIC",
+    "object_id": "Detail",
+    "length_cm": 31,
+    "width_cm": 22,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Набор для машины (30,5×22×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Detail_v3_card.HEIC",
+    "object_id": "Detail",
+    "length_cm": 31,
+    "width_cm": 22,
+    "height_cm": 7,
+    "_comment": "Набор для машины (30,5×22×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Fan_v1.HEIC",
+    "object_id": "Fan",
+    "length_cm": 22,
+    "width_cm": 22,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Фен (22×22×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Fan_v1_card.HEIC",
+    "object_id": "Fan",
+    "length_cm": 22,
+    "width_cm": 22,
+    "height_cm": 8,
+    "_comment": "Фен (22×22×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Fan_v2.HEIC",
+    "object_id": "Fan",
+    "length_cm": 22,
+    "width_cm": 22,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Фен (22×22×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Fan_v2_card.HEIC",
+    "object_id": "Fan",
+    "length_cm": 22,
+    "width_cm": 22,
+    "height_cm": 8,
+    "_comment": "Фен (22×22×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Fan_v3_card.HEIC",
+    "object_id": "Fan",
+    "length_cm": 22,
+    "width_cm": 22,
+    "height_cm": 8,
+    "_comment": "Фен (22×22×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Fan_v4_card.HEIC",
+    "object_id": "Fan",
+    "length_cm": 22,
+    "width_cm": 22,
+    "height_cm": 8,
+    "_comment": "Фен (22×22×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Fan_v5_card.HEIC",
+    "object_id": "Fan",
+    "length_cm": 22,
+    "width_cm": 22,
+    "height_cm": 8,
+    "_comment": "Фен (22×22×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Headphones_v1.HEIC",
+    "object_id": "Headphones",
+    "length_cm": 11,
+    "width_cm": 11,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Наушники (11×11×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Headphones_v1_card.HEIC",
+    "object_id": "Headphones",
+    "length_cm": 11,
+    "width_cm": 11,
+    "height_cm": 8,
+    "_comment": "Наушники (11×11×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Headphones_v2.HEIC",
+    "object_id": "Headphones",
+    "length_cm": 11,
+    "width_cm": 11,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Наушники (11×11×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Headphones_v2_card.HEIC",
+    "object_id": "Headphones",
+    "length_cm": 11,
+    "width_cm": 11,
+    "height_cm": 8,
+    "_comment": "Наушники (11×11×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Headphones_v3.HEIC",
+    "object_id": "Headphones",
+    "length_cm": 11,
+    "width_cm": 11,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Наушники (11×11×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Headphones_v3_card.HEIC",
+    "object_id": "Headphones",
+    "length_cm": 11,
+    "width_cm": 11,
+    "height_cm": 8,
+    "_comment": "Наушники (11×11×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Headphones_v4.HEIC",
+    "object_id": "Headphones",
+    "length_cm": 11,
+    "width_cm": 11,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Наушники (11×11×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Headphones_v5.HEIC",
+    "object_id": "Headphones",
+    "length_cm": 11,
+    "width_cm": 11,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Наушники (11×11×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Jange_v1.HEIC",
+    "object_id": "Jange",
+    "length_cm": 28,
+    "width_cm": 12,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Дженга (28×11,5×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Jange_v1_card.HEIC",
+    "object_id": "Jange",
+    "length_cm": 28,
+    "width_cm": 12,
+    "height_cm": 8,
+    "_comment": "Дженга (28×11,5×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Jange_v2.HEIC",
+    "object_id": "Jange",
+    "length_cm": 28,
+    "width_cm": 12,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Дженга (28×11,5×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Jange_v2_card.HEIC",
+    "object_id": "Jange",
+    "length_cm": 28,
+    "width_cm": 12,
+    "height_cm": 8,
+    "_comment": "Дженга (28×11,5×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Jange_v3.HEIC",
+    "object_id": "Jange",
+    "length_cm": 28,
+    "width_cm": 12,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Дженга (28×11,5×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Jange_v3_card.HEIC",
+    "object_id": "Jange",
+    "length_cm": 28,
+    "width_cm": 12,
+    "height_cm": 8,
+    "_comment": "Дженга (28×11,5×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Jange_v4.HEIC",
+    "object_id": "Jange",
+    "length_cm": 28,
+    "width_cm": 12,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Дженга (28×11,5×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Lego_v1.HEIC",
+    "object_id": "Lego",
+    "length_cm": 38,
+    "width_cm": 26,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Конструктор (38×26×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Lego_v1_card.HEIC",
+    "object_id": "Lego",
+    "length_cm": 38,
+    "width_cm": 26,
+    "height_cm": 7,
+    "_comment": "Конструктор (38×26×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Lego_v2.HEIC",
+    "object_id": "Lego",
+    "length_cm": 38,
+    "width_cm": 26,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Конструктор (38×26×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Lego_v2_card.HEIC",
+    "object_id": "Lego",
+    "length_cm": 38,
+    "width_cm": 26,
+    "height_cm": 7,
+    "_comment": "Конструктор (38×26×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Lego_v3.HEIC",
+    "object_id": "Lego",
+    "length_cm": 38,
+    "width_cm": 26,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Конструктор (38×26×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Lego_v3_card.HEIC",
+    "object_id": "Lego",
+    "length_cm": 38,
+    "width_cm": 26,
+    "height_cm": 7,
+    "_comment": "Конструктор (38×26×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Light_v1.HEIC",
+    "object_id": "Light",
+    "length_cm": 17,
+    "width_cm": 10,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Фонарь (16,5×10×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Light_v1_card.HEIC",
+    "object_id": "Light",
+    "length_cm": 17,
+    "width_cm": 10,
+    "height_cm": 7,
+    "_comment": "Фонарь (16,5×10×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Light_v2.HEIC",
+    "object_id": "Light",
+    "length_cm": 17,
+    "width_cm": 10,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Фонарь (16,5×10×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Light_v2_card.HEIC",
+    "object_id": "Light",
+    "length_cm": 17,
+    "width_cm": 10,
+    "height_cm": 7,
+    "_comment": "Фонарь (16,5×10×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Light_v3.HEIC",
+    "object_id": "Light",
+    "length_cm": 17,
+    "width_cm": 10,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Фонарь (16,5×10×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Light_v3_card.HEIC",
+    "object_id": "Light",
+    "length_cm": 17,
+    "width_cm": 10,
+    "height_cm": 7,
+    "_comment": "Фонарь (16,5×10×7); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Light_v4.HEIC",
+    "object_id": "Light",
+    "length_cm": 17,
+    "width_cm": 10,
+    "height_cm": 7,
+    "distance_m": 0.245,
+    "_comment": "Фонарь (16,5×10×7); без карты, distance_m=0.245 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Massage_v1.HEIC",
+    "object_id": "Massage",
+    "length_cm": 39,
+    "width_cm": 33,
+    "height_cm": 19,
+    "distance_m": 0.305,
+    "_comment": "Массажер (38,5×32,5×19); без карты, distance_m=0.305 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Massage_v1_card.HEIC",
+    "object_id": "Massage",
+    "length_cm": 39,
+    "width_cm": 33,
+    "height_cm": 19,
+    "_comment": "Массажер (38,5×32,5×19); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Massage_v2.HEIC",
+    "object_id": "Massage",
+    "length_cm": 39,
+    "width_cm": 33,
+    "height_cm": 19,
+    "distance_m": 0.305,
+    "_comment": "Массажер (38,5×32,5×19); без карты, distance_m=0.305 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Massage_v2_card.HEIC",
+    "object_id": "Massage",
+    "length_cm": 39,
+    "width_cm": 33,
+    "height_cm": 19,
+    "_comment": "Массажер (38,5×32,5×19); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Massage_v3.HEIC",
+    "object_id": "Massage",
+    "length_cm": 39,
+    "width_cm": 33,
+    "height_cm": 19,
+    "distance_m": 0.305,
+    "_comment": "Массажер (38,5×32,5×19); без карты, distance_m=0.305 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Massage_v3_card.HEIC",
+    "object_id": "Massage",
+    "length_cm": 39,
+    "width_cm": 33,
+    "height_cm": 19,
+    "_comment": "Массажер (38,5×32,5×19); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Shoes_v1.HEIC",
+    "object_id": "Shoes",
+    "length_cm": 34,
+    "width_cm": 20,
+    "height_cm": 12,
+    "distance_m": 0.27,
+    "_comment": "Обувь (33,5×20×12); без карты, distance_m=0.270 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Shoes_v1_card.HEIC",
+    "object_id": "Shoes",
+    "length_cm": 34,
+    "width_cm": 20,
+    "height_cm": 12,
+    "_comment": "Обувь (33,5×20×12); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Shoes_v2.HEIC",
+    "object_id": "Shoes",
+    "length_cm": 34,
+    "width_cm": 20,
+    "height_cm": 12,
+    "distance_m": 0.27,
+    "_comment": "Обувь (33,5×20×12); без карты, distance_m=0.270 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Shoes_v2_card.HEIC",
+    "object_id": "Shoes",
+    "length_cm": 34,
+    "width_cm": 20,
+    "height_cm": 12,
+    "_comment": "Обувь (33,5×20×12); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Shoes_v3.HEIC",
+    "object_id": "Shoes",
+    "length_cm": 34,
+    "width_cm": 20,
+    "height_cm": 12,
+    "distance_m": 0.27,
+    "_comment": "Обувь (33,5×20×12); без карты, distance_m=0.270 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Shoes_v3_card.HEIC",
+    "object_id": "Shoes",
+    "length_cm": 34,
+    "width_cm": 20,
+    "height_cm": 12,
+    "_comment": "Обувь (33,5×20×12); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Shoes_v4.HEIC",
+    "object_id": "Shoes",
+    "length_cm": 34,
+    "width_cm": 20,
+    "height_cm": 12,
+    "distance_m": 0.27,
+    "_comment": "Обувь (33,5×20×12); без карты, distance_m=0.270 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Slovar_v1.HEIC",
+    "object_id": "Slovar",
+    "length_cm": 27,
+    "width_cm": 22,
+    "height_cm": 6,
+    "distance_m": 0.24,
+    "_comment": "Словарь (26,5×21,5×6); без карты, distance_m=0.240 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Slovar_v1_card.HEIC",
+    "object_id": "Slovar",
+    "length_cm": 27,
+    "width_cm": 22,
+    "height_cm": 6,
+    "_comment": "Словарь (26,5×21,5×6); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Slovar_v2.HEIC",
+    "object_id": "Slovar",
+    "length_cm": 27,
+    "width_cm": 22,
+    "height_cm": 6,
+    "distance_m": 0.24,
+    "_comment": "Словарь (26,5×21,5×6); без карты, distance_m=0.240 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Slovar_v2_card.HEIC",
+    "object_id": "Slovar",
+    "length_cm": 27,
+    "width_cm": 22,
+    "height_cm": 6,
+    "_comment": "Словарь (26,5×21,5×6); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Slovar_v3.HEIC",
+    "object_id": "Slovar",
+    "length_cm": 27,
+    "width_cm": 22,
+    "height_cm": 6,
+    "distance_m": 0.24,
+    "_comment": "Словарь (26,5×21,5×6); без карты, distance_m=0.240 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Slovar_v3_card.HEIC",
+    "object_id": "Slovar",
+    "length_cm": 27,
+    "width_cm": 22,
+    "height_cm": 6,
+    "_comment": "Словарь (26,5×21,5×6); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Watch_v1.HEIC",
+    "object_id": "Watch",
+    "length_cm": 12,
+    "width_cm": 10,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Часы (11,5×10×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Watch_v1_card.HEIC",
+    "object_id": "Watch",
+    "length_cm": 12,
+    "width_cm": 10,
+    "height_cm": 8,
+    "_comment": "Часы (11,5×10×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Watch_v2.HEIC",
+    "object_id": "Watch",
+    "length_cm": 12,
+    "width_cm": 10,
+    "height_cm": 8,
+    "distance_m": 0.25,
+    "_comment": "Часы (11,5×10×8); без карты, distance_m=0.250 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Watch_v2_card.HEIC",
+    "object_id": "Watch",
+    "length_cm": 12,
+    "width_cm": 10,
+    "height_cm": 8,
+    "_comment": "Часы (11,5×10×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Watch_v3_card.HEIC",
+    "object_id": "Watch",
+    "length_cm": 12,
+    "width_cm": 10,
+    "height_cm": 8,
+    "_comment": "Часы (11,5×10×8); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Zinger_v.HEIC",
+    "object_id": "Zinger",
+    "length_cm": 18,
+    "width_cm": 13,
+    "height_cm": 3,
+    "distance_m": 0.225,
+    "_comment": "Набор (тонкая) (17,5×12,5×3); без карты, distance_m=0.225 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Zinger_v1.HEIC",
+    "object_id": "Zinger",
+    "length_cm": 18,
+    "width_cm": 13,
+    "height_cm": 3,
+    "distance_m": 0.225,
+    "_comment": "Набор (тонкая) (17,5×12,5×3); без карты, distance_m=0.225 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Zinger_v1_card.HEIC",
+    "object_id": "Zinger",
+    "length_cm": 18,
+    "width_cm": 13,
+    "height_cm": 3,
+    "_comment": "Набор (тонкая) (17,5×12,5×3); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Zinger_v2.HEIC",
+    "object_id": "Zinger",
+    "length_cm": 18,
+    "width_cm": 13,
+    "height_cm": 3,
+    "distance_m": 0.225,
+    "_comment": "Набор (тонкая) (17,5×12,5×3); без карты, distance_m=0.225 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Zinger_v2_card.HEIC",
+    "object_id": "Zinger",
+    "length_cm": 18,
+    "width_cm": 13,
+    "height_cm": 3,
+    "_comment": "Набор (тонкая) (17,5×12,5×3); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Zinger_v3.HEIC",
+    "object_id": "Zinger",
+    "length_cm": 18,
+    "width_cm": 13,
+    "height_cm": 3,
+    "distance_m": 0.225,
+    "_comment": "Набор (тонкая) (17,5×12,5×3); без карты, distance_m=0.225 м (21 см к ближайшей точке + H_min/2 на медиану)"
+  },
+  {
+    "image": "Zinger_v3_card.HEIC",
+    "object_id": "Zinger",
+    "length_cm": 18,
+    "width_cm": 13,
+    "height_cm": 3,
+    "_comment": "Набор (тонкая) (17,5×12,5×3); карта в кадре → дистанция авто"
+  },
+  {
+    "image": "Zinger_v4_card.HEIC",
+    "object_id": "Zinger",
+    "length_cm": 18,
+    "width_cm": 13,
+    "height_cm": 3,
+    "_comment": "Набор (тонкая) (17,5×12,5×3); карта в кадре → дистанция авто"
+  }
+]
